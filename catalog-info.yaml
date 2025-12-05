@@ -1,0 +1,12 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: "test-app-onboard"
+  description: "test-app-onboard"
+  annotations:
+    github.com/project-slug: kkumar-devops/https://github.com/kkumar-devops/model-python-app
+    backstage.io/techdocs-ref: dir:.
+spec:
+  type: documentation
+  lifecycle: experimental
+  owner: "group:default/kubrix"

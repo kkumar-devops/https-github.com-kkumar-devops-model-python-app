@@ -1,0 +1,8 @@
+site_name: "test-app-onboard"
+site_description: "test-app-onboard"
+
+nav:
+  - Introduction: index.md
+
+plugins:
+  - techdocs-core
